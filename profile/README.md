@@ -16,6 +16,7 @@ Stewardship of the network's mission standards — research, articles, features,
 No IRS 501(c)(3) determination letter is on file for the Foundation or the Fellowship, and tax-exempt status is not claimed for either.
 
 - 🏠 Site: [agifuturefoundation.org](https://agifuturefoundation.org) · repo: [agifuturefoundation.org](https://github.com/AGIFutureFoundation/agifuturefoundation.org)
+- 🔬 Research lead: Mike Rice, CEO & Co-Founder — ORCID: [0009-0009-8759-895X](https://orcid.org/0009-0009-8759-895X)
 - 🌍 The worlds app: [WorldForge-Browser](https://github.com/AGIFutureFoundation/WorldForge-Browser) — 41 agentic training worlds on real Earth maps · [play it](https://agifuturefoundation.github.io/WorldForge-Browser/)
 - 🗺️ The network hub: [agicorp-network](https://github.com/AGIFutureFoundation/agicorp-network)
 
