@@ -54,6 +54,8 @@ The machinery the houses run on — agent fleet homes, security, and the corpora
 
 [Omega](https://omega.agifuturefoundation.org) · [CMMC](https://cmmc.agifuturefoundation.org) · [Tactile](https://tactile.agifuturefoundation.org) · [Sentinel](https://sentinel.agifuturefoundation.org) · [Insidr — the agentic corporate manager](https://insidr.agifuturefoundation.org) · [Fiduciary Shield](https://shield.agifuturefoundation.org) · [TrueForge](https://trueforge.agifuturefoundation.org)
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+
 ## 📌 Category index — every repo has a home
 
 | Category | Board | Canonical faces |
